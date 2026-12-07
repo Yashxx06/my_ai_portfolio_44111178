@@ -1,0 +1,802 @@
+[
+  {
+    "paper_id": "P001",
+    "title": "Calibrating Uncertainty in Small-Data Visual Recognition",
+    "year": 2018,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "abstract": "Fine-grained visual recognition when labeled images are scarce. This study investigates the issue through a metric-learning encoder with temperature scaling and class-aware augmentation. The evaluation uses three public image collections and a newly curated set of industrial components. Results indicate that calibration reduced overconfident errors while preserving competitive top-one accuracy. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, performance remained sensitive to shifts in camera viewpoint. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "uncertainty estimation; metric learning; image recognition; small data"
+  },
+  {
+    "paper_id": "P002",
+    "title": "Auditing Shortcut Learning in Multimodal Models",
+    "year": 2019,
+    "venue": "NeurIPS",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address models may rely on incidental correlations rather than meaningful cross-modal evidence by developing counterfactual image-text pairs and attribution consistency tests. Experiments draw on news photographs paired with captions from multiple publishers, with comparisons against established baselines and targeted stress tests. The results show that the audit exposed caption-source cues that inflated benchmark scores. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, attribution maps were not always stable across model families. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "multimodal learning; shortcut learning; model auditing; explainability"
+  },
+  {
+    "paper_id": "P003",
+    "title": "Adaptive Planning with Language-Conditioned Agents",
+    "year": 2020,
+    "venue": "International Conference on Learning Representations",
+    "abstract": "This paper presents an empirical investigation of long-horizon agents struggle when instructions are incomplete or environments change. The proposed approach uses a hierarchical planner combining language parsing, state tracking, and constrained action selection, and is assessed with simulated household and warehouse tasks with delayed feedback. Across the reported experiments, replanning improved task completion and reduced unnecessary actions. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that results depended on accurate state observations. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "language agents; planning; reinforcement learning; task execution"
+  },
+  {
+    "paper_id": "P004",
+    "title": "Federated Learning under Unequal Client Reliability",
+    "year": 2021,
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "abstract": "Distributed training can be distorted by intermittent or low-quality participants. This study investigates the issue through a reliability-weighted aggregation rule with robust update screening. The evaluation uses heterogeneous mobile-device traces and controlled client simulations. Results indicate that the method improved convergence when participation and data quality varied. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, reliability estimates introduced additional communication overhead. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "federated learning; robust aggregation; edge intelligence; non-IID data"
+  },
+  {
+    "paper_id": "P005",
+    "title": "Detecting Concept Drift in Streaming Sensor Models",
+    "year": 2022,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address predictive models degrade as operating conditions evolve by developing a drift monitor combining feature-distribution tests with delayed-label error signals. Experiments draw on industrial sensor streams containing seasonal and abrupt regime changes, with comparisons against established baselines and targeted stress tests. The results show that the combined monitor detected meaningful shifts earlier than either signal alone. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, very gradual drift remained difficult to distinguish from noise. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "concept drift; streaming data; monitoring; predictive models"
+  },
+  {
+    "paper_id": "P006",
+    "title": "Efficient Neural Search for Structured Documents",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "abstract": "This paper presents an empirical investigation of retrieval systems often miss relations expressed across tables and prose. The proposed approach uses a dual-encoder architecture with cell-to-sentence alignment and reranking, and is assessed with technical reports containing linked paragraphs, tables, and metadata. Across the reported experiments, relation-aware reranking improved evidence retrieval for compound questions. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that the approach required document-specific preprocessing. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "neural retrieval; document AI; table understanding; reranking"
+  },
+  {
+    "paper_id": "P007",
+    "title": "Human Feedback for Safer Generative Interfaces",
+    "year": 2024,
+    "venue": "International Conference on Learning Representations",
+    "abstract": "Preference data can underrepresent uncommon but consequential user requests. This study investigates the issue through a stratified feedback protocol with disagreement-aware reward estimation. The evaluation uses annotated conversational scenarios spanning routine and edge-case interactions. Results indicate that stratification improved reviewer agreement and reduced several recurring failure patterns. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, the evaluation did not establish performance in every language. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "human feedback; generative systems; evaluation; safety"
+  },
+  {
+    "paper_id": "P008",
+    "title": "Compressing Vision Transformers for Embedded Inspection",
+    "year": 2025,
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address high-capacity visual models exceed the memory budgets of inspection devices by developing structured pruning followed by quantization-aware fine-tuning. Experiments draw on surface-defect images processed on low-power edge hardware, with comparisons against established baselines and targeted stress tests. The results show that the compressed model retained useful defect recall at substantially lower memory use. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, rare defect categories remained difficult after compression. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "vision transformers; model compression; edge AI; inspection"
+  },
+  {
+    "paper_id": "P009",
+    "title": "Causal Feature Selection for Operational Forecasting",
+    "year": 2026,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "abstract": "This paper presents an empirical investigation of correlated predictors can produce brittle forecasts under intervention. The proposed approach uses a constraint-based selection procedure combining domain graphs and observational tests, and is assessed with energy-demand and logistics forecasting datasets. Across the reported experiments, selected features were more stable across held-out operational regimes. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that causal assumptions required careful review by domain specialists. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "causal inference; feature selection; forecasting; robustness"
+  },
+  {
+    "paper_id": "P010",
+    "title": "Evaluating Retrieval-Augmented Generation with Evidence Gaps",
+    "year": 2018,
+    "venue": "NeurIPS",
+    "abstract": "Generated answers may appear fluent even when source collections are incomplete. This study investigates the issue through a benchmark separating answerability, citation support, and abstention quality. The evaluation uses curated question sets with deliberately missing, conflicting, and stale documents. Results indicate that evidence-aware scoring distinguished grounded answers from plausible unsupported output. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, benchmark coverage was limited to English technical material. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "retrieval-augmented generation; evaluation; citations; abstention"
+  },
+  {
+    "paper_id": "P011",
+    "title": "Early Deterioration Signals in General Wards",
+    "year": 2021,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address subtle physiological changes may precede unplanned escalation of care by developing a temporal model using routinely charted observations and missingness indicators. Experiments draw on de-identified ward records from two hospital systems, with comparisons against established baselines and targeted stress tests. The results show that the model improved lead time over threshold-based alerts at comparable alert volume. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, site-specific workflows affected calibration. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "clinical prediction; early warning; electronic records; temporal modeling"
+  },
+  {
+    "paper_id": "P012",
+    "title": "Privacy-Preserving Analysis of Medical Images",
+    "year": 2022,
+    "venue": "The Lancet Digital Health",
+    "abstract": "This paper presents an empirical investigation of multi-institutional image studies are constrained by restrictions on data exchange. The proposed approach uses federated representation learning with secure parameter aggregation, and is assessed with retinal and chest imaging cohorts distributed across participating centers. Across the reported experiments, collaborative training improved representation quality over isolated baselines. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that institutional differences still produced uneven subgroup performance. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "medical imaging; federated learning; privacy; representation learning"
+  },
+  {
+    "paper_id": "P013",
+    "title": "Understanding Medication Adherence from Patient Messages",
+    "year": 2023,
+    "venue": "AMIA Annual Symposium Proceedings",
+    "abstract": "Clinical teams have limited capacity to interpret large volumes of patient-reported barriers. This study investigates the issue through a language-processing pipeline that extracts concerns, uncertainty, and follow-up needs. The evaluation uses consented portal messages paired with clinician-reviewed annotations. Results indicate that the system identified recurring access and side-effect concerns for review. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, automated extraction was not suitable for independent treatment decisions. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "medication adherence; clinical NLP; patient communication; decision support"
+  },
+  {
+    "paper_id": "P014",
+    "title": "Assessing Bias in Automated Diabetic Retinopathy Screening",
+    "year": 2024,
+    "venue": "Journal of Biomedical Informatics",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address screening performance can vary with demographic and acquisition conditions by developing a subgroup evaluation protocol with image-quality stratification. Experiments draw on retinal photographs collected using several camera types, with comparisons against established baselines and targeted stress tests. The results show that quality-aware reporting revealed differences hidden by aggregate sensitivity. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, some demographic groups were sparsely represented. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "diabetic retinopathy; screening; algorithmic bias; retinal imaging"
+  },
+  {
+    "paper_id": "P015",
+    "title": "Wearable Signals for Postoperative Recovery Tracking",
+    "year": 2025,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "abstract": "This paper presents an empirical investigation of recovery assessments between follow-up visits are often intermittent. The proposed approach uses a longitudinal analysis of activity, sleep, and patient-reported symptoms, and is assessed with wearable measurements and recovery diaries from elective surgery patients. Across the reported experiments, combined signals described recovery trajectories more consistently than step counts alone. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that device non-wear and individual routines complicated interpretation. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "wearables; postoperative care; longitudinal analysis; recovery"
+  },
+  {
+    "paper_id": "P016",
+    "title": "Reducing Duplicate Laboratory Testing through Workflow Analytics",
+    "year": 2026,
+    "venue": "The Lancet Digital Health",
+    "abstract": "Repeated tests may occur when results are overlooked during care transitions. This study investigates the issue through process mining over order, result, and encounter event logs. The evaluation uses hospital laboratory workflows across medical and surgical departments. Results indicate that targeted workflow changes reduced selected low-value repeat orders. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, the analysis could not determine appropriateness for every individual case. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "laboratory utilization; process mining; clinical workflow; quality improvement"
+  },
+  {
+    "paper_id": "P017",
+    "title": "Explainable Risk Models for Chronic Kidney Disease Follow-up",
+    "year": 2018,
+    "venue": "AMIA Annual Symposium Proceedings",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address risk estimates are difficult to act on when their drivers are unclear by developing a calibrated gradient-boosting model with clinician-reviewed local explanations. Experiments draw on longitudinal outpatient records and laboratory measurements, with comparisons against established baselines and targeted stress tests. The results show that explanations highlighted trends that clinicians considered relevant to review. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, feature associations should not be interpreted as causal effects. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "chronic kidney disease; risk prediction; explainable AI; outpatient care"
+  },
+  {
+    "paper_id": "P018",
+    "title": "Speech-Based Assessment of Respiratory Symptoms",
+    "year": 2019,
+    "venue": "Journal of Biomedical Informatics",
+    "abstract": "This paper presents an empirical investigation of self-reported symptom scales may miss changes between appointments. The proposed approach uses acoustic feature analysis combined with structured symptom questionnaires, and is assessed with recorded breathing and speech tasks collected under a clinical protocol. Across the reported experiments, within-person trends showed promise for supporting symptom monitoring. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that background noise and language variation affected signal quality. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "speech analysis; respiratory health; digital biomarkers; monitoring"
+  },
+  {
+    "paper_id": "P019",
+    "title": "Mapping Delays in Cancer Diagnostic Pathways",
+    "year": 2020,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "abstract": "Fragmented referrals can lengthen the interval between abnormal findings and diagnosis. This study investigates the issue through a pathway analysis linking imaging, pathology, and referral timestamps. The evaluation uses de-identified records from a regional cancer network. Results indicate that the analysis identified handoff stages associated with longer delays. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, timestamp completeness varied across participating facilities. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "cancer diagnosis; care pathways; health informatics; process analysis"
+  },
+  {
+    "paper_id": "P020",
+    "title": "Evaluating Clinical Note Summaries for Handover",
+    "year": 2021,
+    "venue": "The Lancet Digital Health",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address brief summaries can omit details needed by the next care team by developing a clinician-rated framework measuring factuality, coverage, and action clarity. Experiments draw on synthetic and de-identified inpatient handover notes, with comparisons against established baselines and targeted stress tests. The results show that structured review found that explicit uncertainty statements improved trust. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, ratings differed by specialty and experience level. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "clinical summarization; handover; natural language processing; evaluation"
+  },
+  {
+    "paper_id": "P021",
+    "title": "Behavioral Detection of Credential Abuse in Enterprise Logs",
+    "year": 2024,
+    "venue": "Computers & Security",
+    "abstract": "This paper presents an empirical investigation of valid accounts can be misused in ways that evade signature-based monitoring. The proposed approach uses a sequence model combining login context, device changes, and access patterns, and is assessed with sanitized authentication events from a simulated enterprise environment. Across the reported experiments, contextual features improved detection of anomalous sessions over static rules. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that rare legitimate workflows generated false positives. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "identity security; anomaly detection; authentication; enterprise logs"
+  },
+  {
+    "paper_id": "P022",
+    "title": "Measuring Software Supply-Chain Exposure in Package Ecosystems",
+    "year": 2025,
+    "venue": "IEEE Symposium on Security and Privacy",
+    "abstract": "Dependency graphs make it difficult to understand the reach of vulnerable components. This study investigates the issue through a graph analysis linking package versions, maintainers, and downstream projects. The evaluation uses public package metadata and archived vulnerability advisories. Results indicate that centrality and version-age measures highlighted different forms of exposure. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, metadata gaps limited conclusions about actual deployment. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "software supply chain; dependency graphs; vulnerabilities; package security"
+  },
+  {
+    "paper_id": "P023",
+    "title": "Robust Phishing Detection across Writing Styles",
+    "year": 2026,
+    "venue": "USENIX Security Symposium",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address message classifiers may fail when attackers vary tone, language, or formatting by developing a domain-adaptive text classifier evaluated with temporal and style-held-out splits. Experiments draw on labeled organizational messages and carefully reviewed benign examples, with comparisons against established baselines and targeted stress tests. The results show that style-aware evaluation exposed weaknesses hidden by random train-test splits. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, the model still struggled with very short messages. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "phishing; text classification; domain adaptation; email security"
+  },
+  {
+    "paper_id": "P024",
+    "title": "Privacy-Aware Intrusion Analytics at the Network Edge",
+    "year": 2018,
+    "venue": "ACM Conference on Computer and Communications Security",
+    "abstract": "This paper presents an empirical investigation of centralized telemetry creates privacy and bandwidth concerns for smaller networks. The proposed approach uses local feature extraction with periodically shared aggregate statistics, and is assessed with edge gateway traces generated from diverse traffic profiles. Across the reported experiments, the approach retained useful detection performance while reducing raw-data transfer. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that aggregate updates sometimes obscured rare local events. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "intrusion detection; edge computing; privacy; network telemetry"
+  },
+  {
+    "paper_id": "P025",
+    "title": "Security Testing of Container Configuration Defaults",
+    "year": 2019,
+    "venue": "Computers & Security",
+    "abstract": "Misconfigured defaults can expose services even when application code is sound. This study investigates the issue through a static configuration analyzer paired with reproducible deployment tests. The evaluation uses container manifests from open-source projects and controlled examples. Results indicate that the analyzer identified recurring privilege and network-isolation weaknesses. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, static checks could not establish runtime exploitability. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "container security; configuration analysis; DevSecOps; static analysis"
+  },
+  {
+    "paper_id": "P026",
+    "title": "Modeling Ransomware Readiness in Small Organizations",
+    "year": 2020,
+    "venue": "IEEE Symposium on Security and Privacy",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address smaller organizations often lack measurable evidence of recovery preparedness by developing a maturity assessment combining backup, access, and incident-response indicators. Experiments draw on survey responses and tabletop exercise observations from small firms, with comparisons against established baselines and targeted stress tests. The results show that exercise performance provided information not captured by policy checklists. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, self-reported controls may overstate actual readiness. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "ransomware preparedness; resilience; small business; incident response"
+  },
+  {
+    "paper_id": "P027",
+    "title": "Detecting Data Exfiltration through Encrypted Traffic Metadata",
+    "year": 2021,
+    "venue": "USENIX Security Symposium",
+    "abstract": "This paper presents an empirical investigation of encryption limits payload inspection while traffic patterns may retain behavioral clues. The proposed approach uses a flow-level classifier using timing, volume, and destination diversity, and is assessed with laboratory traffic captures representing routine and unusual transfers. Across the reported experiments, metadata features separated several broad behavioral classes. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that classification was less reliable when traffic was heavily multiplexed. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "encrypted traffic; data exfiltration; flow analysis; privacy"
+  },
+  {
+    "paper_id": "P028",
+    "title": "A Reproducible Benchmark for API Authorization Flaws",
+    "year": 2022,
+    "venue": "ACM Conference on Computer and Communications Security",
+    "abstract": "Authorization defects are inconsistently represented in application security evaluations. This study investigates the issue through a benchmark of role, resource, and operation combinations with test oracles. The evaluation uses purpose-built web services and reviewed open-source examples. Results indicate that the benchmark improved repeatability across scanners and manual review teams. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, the test suite covered a bounded set of authorization patterns. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "API security; access control; benchmarking; web applications"
+  },
+  {
+    "paper_id": "P029",
+    "title": "Threat Intelligence Deduplication with Entity Resolution",
+    "year": 2023,
+    "venue": "Computers & Security",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address reports often describe the same infrastructure using inconsistent identifiers by developing a probabilistic matching pipeline over domains, certificates, and campaign references. Experiments draw on publicly available threat reports and normalized indicator feeds, with comparisons against established baselines and targeted stress tests. The results show that entity resolution reduced duplicate records while preserving uncertain links. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, source reliability varied and required provenance tracking. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "threat intelligence; entity resolution; cyber threat analysis; provenance"
+  },
+  {
+    "paper_id": "P030",
+    "title": "Usable Security Warnings for Developer Toolchains",
+    "year": 2024,
+    "venue": "IEEE Symposium on Security and Privacy",
+    "abstract": "This paper presents an empirical investigation of frequent warnings can be ignored when their consequences are unclear. The proposed approach uses a controlled usability study comparing concise, contextual warning designs, and is assessed with developer tasks involving dependency and permission decisions. Across the reported experiments, participants responded more accurately when warnings explained affected assets. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that the study measured short tasks rather than long-term habits. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "usable security; developer experience; warnings; human factors"
+  },
+  {
+    "paper_id": "P031",
+    "title": "Neighborhood Heat Exposure under Changing Urban Form",
+    "year": 2018,
+    "venue": "International Journal of Applied Earth Observation and Geoinformation",
+    "abstract": "Citywide averages conceal substantial variation in residents' heat exposure. This study investigates the issue through a spatial model combining land cover, building density, and weather observations. The evaluation uses multi-year satellite products and neighborhood temperature sensors. Results indicate that tree cover and surface materials explained meaningful local differences. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, sensor coverage was uneven in dense built-up areas. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "urban heat; climate adaptation; remote sensing; spatial analysis"
+  },
+  {
+    "paper_id": "P032",
+    "title": "Estimating Coastal Flood Risk with Compound Events",
+    "year": 2019,
+    "venue": "Environmental Research Letters",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address coastal impacts can intensify when rainfall, surge, and high tides coincide by developing a probabilistic framework for joint extremes and exposure mapping. Experiments draw on tide-gauge records, rainfall observations, and elevation data, with comparisons against established baselines and targeted stress tests. The results show that joint-event estimates differed from assessments based on single hazards. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, uncertainty in local elevation data affected fine-scale estimates. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "coastal flooding; compound events; risk modeling; sea level"
+  },
+  {
+    "paper_id": "P033",
+    "title": "Crop Yield Stability during Variable Monsoon Seasons",
+    "year": 2020,
+    "venue": "Nature Climate Change",
+    "abstract": "This paper presents an empirical investigation of seasonal rainfall variability complicates planning for rain-fed agriculture. The proposed approach uses a crop-stage model integrating rainfall timing, soil moisture, and temperature, and is assessed with district-level crop statistics and gridded weather observations. Across the reported experiments, timing-sensitive indicators explained yield variation beyond seasonal totals. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that reported yields included changes in farming practices. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "monsoon variability; crop yield; climate impacts; agriculture"
+  },
+  {
+    "paper_id": "P034",
+    "title": "Tracking Glacier Lake Expansion from Satellite Time Series",
+    "year": 2021,
+    "venue": "Climate Services",
+    "abstract": "Rapidly changing lake boundaries are difficult to monitor consistently. This study investigates the issue through an automated water segmentation workflow with temporal quality checks. The evaluation uses multispectral imagery covering several high-altitude catchments. Results indicate that the workflow produced comparable annual area estimates across sensors. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, cloud cover and seasonal acquisition differences remained limiting. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "glacier lakes; satellite imagery; cryosphere; change detection"
+  },
+  {
+    "paper_id": "P035",
+    "title": "Carbon Accounting for Distributed Building Retrofits",
+    "year": 2022,
+    "venue": "International Journal of Applied Earth Observation and Geoinformation",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address reported savings from separate upgrades may overlap or use inconsistent baselines by developing a measurement framework combining meter data and retrofit records. Experiments draw on public-building energy audits and interval consumption data, with comparisons against established baselines and targeted stress tests. The results show that normalized baselines improved comparison across building types. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, occupancy changes remained a source of uncertainty. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "building efficiency; carbon accounting; energy retrofit; measurement"
+  },
+  {
+    "paper_id": "P036",
+    "title": "Drought Indicators for Reservoir Operations",
+    "year": 2023,
+    "venue": "Environmental Research Letters",
+    "abstract": "This paper presents an empirical investigation of single drought indices may not represent both inflow scarcity and demand pressure. The proposed approach uses a multi-indicator dashboard using hydrological and operational variables, and is assessed with reservoir inflows, storage histories, and regional demand records. Across the reported experiments, combined indicators distinguished meteorological and operational stress. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that transferability depended on reservoir operating rules. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "drought monitoring; reservoirs; water resources; decision support"
+  },
+  {
+    "paper_id": "P037",
+    "title": "Evaluating Urban Tree Survival under Hotter Summers",
+    "year": 2024,
+    "venue": "Nature Climate Change",
+    "abstract": "Planting targets do not reveal whether young trees persist through heat stress. This study investigates the issue through a survival analysis linking species, planting context, and local weather. The evaluation uses municipal tree inventories and repeated canopy surveys. Results indicate that establishment conditions were strongly associated with early survival. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, maintenance records were incomplete for some sites. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "urban forestry; heat adaptation; tree survival; city planning"
+  },
+  {
+    "paper_id": "P038",
+    "title": "Methane Monitoring across Mixed Agricultural Landscapes",
+    "year": 2025,
+    "venue": "Climate Services",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address regional emissions estimates are uncertain where sources are spatially dispersed by developing a fusion approach combining field measurements and atmospheric observations. Experiments draw on farm-level activity data and periodic remote-sensing products, with comparisons against established baselines and targeted stress tests. The results show that source-informed fusion narrowed uncertainty in selected monitoring periods. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, cloud and wind conditions constrained observation frequency. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "methane emissions; agriculture; atmospheric monitoring; data fusion"
+  },
+  {
+    "paper_id": "P039",
+    "title": "Climate Risk Disclosure and Corporate Adaptation Plans",
+    "year": 2026,
+    "venue": "International Journal of Applied Earth Observation and Geoinformation",
+    "abstract": "This paper presents an empirical investigation of disclosure quality varies even among firms facing similar physical hazards. The proposed approach uses a text and indicator analysis of publicly available adaptation reports, and is assessed with multi-sector corporate disclosures over several reporting years. Across the reported experiments, specificity of location and action was more informative than generic risk language. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that disclosures did not independently verify implementation. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "climate risk; corporate adaptation; disclosure; text analysis"
+  },
+  {
+    "paper_id": "P040",
+    "title": "Assessing Cooling Access during Extreme Heat",
+    "year": 2018,
+    "venue": "Environmental Research Letters",
+    "abstract": "Access to public cooling facilities can be uneven across neighborhoods. This study investigates the issue through a network accessibility model incorporating transit and population vulnerability. The evaluation uses facility locations, transport schedules, and census-scale population data. Results indicate that travel-time measures revealed gaps obscured by straight-line distance. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, opening hours and informal support networks were not fully captured. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "heat resilience; cooling centers; accessibility; environmental justice"
+  },
+  {
+    "paper_id": "P041",
+    "title": "Feedback Timing and Revision Quality in Online Writing Courses",
+    "year": 2021,
+    "venue": "Computers & Education",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address students may receive comments too late to use them in subsequent drafts by developing a course-level comparison of immediate and staged feedback schedules. Experiments draw on version histories, rubric scores, and student reflections, with comparisons against established baselines and targeted stress tests. The results show that staged feedback was associated with more targeted revisions. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, course design and instructor practices varied between groups. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "writing instruction; feedback timing; online learning; revision"
+  },
+  {
+    "paper_id": "P042",
+    "title": "Predicting Course Withdrawal from Learning Platform Activity",
+    "year": 2022,
+    "venue": "IEEE Transactions on Learning Technologies",
+    "abstract": "This paper presents an empirical investigation of early disengagement can be difficult to distinguish from irregular study habits. The proposed approach uses a temporal classifier using activity sequences and assignment milestones, and is assessed with anonymized learning-management records across introductory courses. Across the reported experiments, milestone-aware features improved early identification of disengagement. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that the model required safeguards against labeling students unfairly. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "learning analytics; student retention; temporal classification; education"
+  },
+  {
+    "paper_id": "P043",
+    "title": "Accessibility Evaluation of Interactive Science Simulations",
+    "year": 2023,
+    "venue": "International Conference on Learning Analytics & Knowledge",
+    "abstract": "Visual and interaction design can exclude learners using assistive technologies. This study investigates the issue through an accessibility audit combined with task-based testing by diverse users. The evaluation uses browser-based simulations covering physics and biology concepts. Results indicate that keyboard and screen-reader barriers appeared in otherwise popular activities. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, the sample did not represent every assistive technology. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "educational technology; accessibility; simulations; inclusive design"
+  },
+  {
+    "paper_id": "P044",
+    "title": "Peer Instruction in Large Introductory Programming Classes",
+    "year": 2024,
+    "venue": "Journal of Educational Computing Research",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address large class sizes make it difficult to diagnose misconceptions during lessons by developing a structured peer-discussion sequence with short concept questions. Experiments draw on multiple sections of an introductory programming course, with comparisons against established baselines and targeted stress tests. The results show that explanations exchanged between peers were associated with improved question accuracy. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, participation varied with classroom culture. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "peer instruction; programming education; active learning; assessment"
+  },
+  {
+    "paper_id": "P045",
+    "title": "Comparing Automated and Instructor Feedback on Code Quality",
+    "year": 2025,
+    "venue": "Computers & Education",
+    "abstract": "This paper presents an empirical investigation of automated comments can be immediate but may miss conceptual misunderstandings. The proposed approach uses a mixed-method study of static-analysis feedback and instructor review, and is assessed with student programming submissions and follow-up interviews. Across the reported experiments, combined feedback supported faster correction of common style issues. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that automated suggestions sometimes distracted from algorithmic reasoning. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "computer science education; automated feedback; code quality; pedagogy"
+  },
+  {
+    "paper_id": "P046",
+    "title": "Measuring Knowledge Transfer in Virtual Laboratory Activities",
+    "year": 2026,
+    "venue": "IEEE Transactions on Learning Technologies",
+    "abstract": "Completion of a simulation does not necessarily indicate transferable understanding. This study investigates the issue through a delayed assessment using unfamiliar experimental scenarios. The evaluation uses undergraduate laboratory modules and post-activity interviews. Results indicate that students who documented predictions explained new cases more consistently. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, delayed participation reduced the available follow-up sample. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "virtual laboratories; knowledge transfer; science learning; assessment"
+  },
+  {
+    "paper_id": "P047",
+    "title": "Language Support in Multilingual Mathematics Classrooms",
+    "year": 2018,
+    "venue": "International Conference on Learning Analytics & Knowledge",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address technical vocabulary can obstruct mathematical reasoning for multilingual learners by developing a classroom intervention pairing visual representations with bilingual glossaries. Experiments draw on middle-school lessons on ratios, algebra, and measurement, with comparisons against established baselines and targeted stress tests. The results show that students used mathematical explanations more precisely after guided vocabulary work. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, effects differed by prior language proficiency. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "mathematics education; multilingual learning; vocabulary; classroom study"
+  },
+  {
+    "paper_id": "P048",
+    "title": "Designing Low-Bandwidth Learning Materials for Rural Connectivity",
+    "year": 2019,
+    "venue": "Journal of Educational Computing Research",
+    "abstract": "This paper presents an empirical investigation of video-heavy courses are unreliable where connectivity is intermittent. The proposed approach uses a modular content format with downloadable text, audio, and short demonstrations, and is assessed with course access logs and learner feedback from low-connectivity settings. Across the reported experiments, offline-first materials increased continuity of access during network outages. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that download access did not guarantee time or device availability. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "rural education; low bandwidth; offline learning; digital inclusion"
+  },
+  {
+    "paper_id": "P049",
+    "title": "Rubric Consistency in Project-Based Assessment",
+    "year": 2020,
+    "venue": "Computers & Education",
+    "abstract": "Open-ended projects can receive inconsistent marks across assessors. This study investigates the issue through a rubric calibration protocol with anchor examples and moderation rounds. The evaluation uses engineering design projects evaluated by multiple instructors. Results indicate that moderation reduced score dispersion without removing substantive feedback. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, calibration required protected instructor time. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "project-based learning; assessment reliability; rubrics; engineering education"
+  },
+  {
+    "paper_id": "P050",
+    "title": "Student Question Generation as a Learning Strategy",
+    "year": 2021,
+    "venue": "IEEE Transactions on Learning Technologies",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address students often focus on answer recall rather than identifying conceptual gaps by developing a guided question-generation activity embedded in weekly readings. Experiments draw on course quizzes, submitted questions, and reflective journals, with comparisons against established baselines and targeted stress tests. The results show that question quality improved when students received examples and revision prompts. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, the study did not isolate effects from other study habits. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "metacognition; question generation; reading comprehension; learning strategies"
+  },
+  {
+    "paper_id": "P051",
+    "title": "Visual Servoing for Manipulation under Partial Occlusion",
+    "year": 2024,
+    "venue": "IEEE International Conference on Robotics and Automation",
+    "abstract": "This paper presents an empirical investigation of robotic grippers lose visual feedback when objects are partly hidden. The proposed approach uses a camera-based controller combining pose estimates with contact feedback, and is assessed with bench-top manipulation trials using household objects. Across the reported experiments, contact cues improved recovery from several visually ambiguous grasps. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that performance declined with highly reflective surfaces. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "robot manipulation; visual servoing; occlusion; grasping"
+  },
+  {
+    "paper_id": "P052",
+    "title": "Safe Navigation in Shared Human-Robot Workspaces",
+    "year": 2025,
+    "venue": "Robotics and Autonomous Systems",
+    "abstract": "Mobile robots must account for people whose motion is difficult to predict. This study investigates the issue through a local planner using uncertainty-aware pedestrian trajectories. The evaluation uses structured indoor trials and replayed human movement sequences. Results indicate that the planner maintained smoother separation in several crowded scenarios. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, trajectory estimates remained uncertain during abrupt direction changes. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "human-robot interaction; navigation; motion prediction; safety"
+  },
+  {
+    "paper_id": "P053",
+    "title": "Learning Tactile Skills with Limited Demonstrations",
+    "year": 2026,
+    "venue": "International Conference on Intelligent Robots and Systems",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address contact-rich tasks are expensive to demonstrate repeatedly by developing a policy learner using tactile embeddings and simulation-assisted variation. Experiments draw on assembly tasks involving connectors and deformable materials, with comparisons against established baselines and targeted stress tests. The results show that the learned policy generalized to modest changes in object pose. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, simulated contact did not capture every material property. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "tactile sensing; imitation learning; manipulation; sim-to-real"
+  },
+  {
+    "paper_id": "P054",
+    "title": "Coordinated Inspection by Heterogeneous Aerial Robots",
+    "year": 2018,
+    "venue": "IEEE Robotics and Automation Letters",
+    "abstract": "This paper presents an empirical investigation of inspection teams must divide work across platforms with different endurance and sensors. The proposed approach uses a task allocator balancing coverage, energy, and sensor suitability, and is assessed with simulated infrastructure sites and a small field demonstration. Across the reported experiments, heterogeneous allocation reduced redundant coverage in tested layouts. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that wind and communication loss altered feasible assignments. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "multi-robot systems; aerial inspection; task allocation; coordination"
+  },
+  {
+    "paper_id": "P055",
+    "title": "Force Estimation for Collaborative Assembly",
+    "year": 2019,
+    "venue": "IEEE International Conference on Robotics and Automation",
+    "abstract": "Shared assembly requires reliable estimates of contact forces without bulky sensors. This study investigates the issue through a joint estimator using motor current, kinematics, and compliant motion. The evaluation uses robot-arm experiments with several assembly tolerances. Results indicate that the estimator distinguished broad contact conditions across tested tasks. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, accuracy depended on friction and payload calibration. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "collaborative robotics; force estimation; assembly; compliant control"
+  },
+  {
+    "paper_id": "P056",
+    "title": "Reconfigurable Grippers for Irregular Agricultural Produce",
+    "year": 2020,
+    "venue": "Robotics and Autonomous Systems",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address fixed gripper geometry can damage produce with variable size and shape by developing a modular finger design with adaptive closure and pressure feedback. Experiments draw on laboratory trials using produce samples with varied geometry, with comparisons against established baselines and targeted stress tests. The results show that adaptation improved stable handling while limiting excessive contact pressure. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, field dust and moisture were not fully represented. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "agricultural robotics; gripper design; adaptive manipulation; produce handling"
+  },
+  {
+    "paper_id": "P057",
+    "title": "Long-Term Localization in Changing Indoor Environments",
+    "year": 2021,
+    "venue": "International Conference on Intelligent Robots and Systems",
+    "abstract": "This paper presents an empirical investigation of furniture movement and seasonal lighting can undermine robot localization. The proposed approach uses a map update method separating persistent structure from transient objects, and is assessed with multi-session indoor robot recordings across changing layouts. Across the reported experiments, persistent landmarks supported more consistent relocalization. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that large structural changes still required map maintenance. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "robot localization; SLAM; dynamic environments; mapping"
+  },
+  {
+    "paper_id": "P058",
+    "title": "Gesture Interfaces for Assistive Mobile Robots",
+    "year": 2022,
+    "venue": "IEEE Robotics and Automation Letters",
+    "abstract": "Users may need simple ways to guide robots without specialized controllers. This study investigates the issue through a gesture recognizer with confidence-aware command confirmation. The evaluation uses recorded interactions involving seated and standing participants. Results indicate that confirmation reduced unintended motion from ambiguous gestures. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, the vocabulary and participant pool were limited. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "assistive robotics; gesture recognition; human-robot interaction; interfaces"
+  },
+  {
+    "paper_id": "P059",
+    "title": "Energy-Aware Scheduling for Robotic Warehouse Fleets",
+    "year": 2023,
+    "venue": "IEEE International Conference on Robotics and Automation",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address charging decisions can interrupt service when many robots share limited stations by developing a rolling-horizon scheduler coordinating jobs, battery state, and charger queues. Experiments draw on warehouse simulations calibrated with operational task patterns, with comparisons against established baselines and targeted stress tests. The results show that joint scheduling reduced avoidable charging congestion. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, results depended on the assumed job arrival distribution. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "warehouse robotics; fleet management; energy scheduling; optimization"
+  },
+  {
+    "paper_id": "P060",
+    "title": "Evaluating Recovery Behaviors after Robot Task Failure",
+    "year": 2024,
+    "venue": "Robotics and Autonomous Systems",
+    "abstract": "This paper presents an empirical investigation of robots may repeat ineffective actions when an object or tool is unavailable. The proposed approach uses a failure taxonomy linked to diagnosis and recovery policy selection, and is assessed with manipulation benchmarks with deliberately varied task interruptions. Across the reported experiments, explicit failure categories improved recovery selection in repeated trials. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that the taxonomy required extension for novel tool interactions. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "robot learning; failure recovery; manipulation; benchmarking"
+  },
+  {
+    "paper_id": "P061",
+    "title": "Data Versioning Practices for Reproducible Analytics",
+    "year": 2018,
+    "venue": "Data Mining and Knowledge Discovery",
+    "abstract": "Analytical results are difficult to reproduce when datasets change silently. This study investigates the issue through a lightweight lineage model linking snapshots, transformations, and reports. The evaluation uses collaborative analytics projects with repeated data refreshes. Results indicate that explicit lineage reduced ambiguity when teams compared historical results. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, manual metadata entry remained a source of omissions. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "data provenance; reproducibility; analytics; versioning"
+  },
+  {
+    "paper_id": "P062",
+    "title": "Fair Missing-Value Imputation for Public Service Records",
+    "year": 2019,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address missingness patterns may differ across communities and service channels by developing a comparative evaluation of imputation methods with subgroup error reporting. Experiments draw on administrative datasets containing structured and temporal attributes, with comparisons against established baselines and targeted stress tests. The results show that global error rankings concealed substantial subgroup differences. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, the analysis could not determine why each field was missing. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "missing data; imputation; fairness; public sector analytics"
+  },
+  {
+    "paper_id": "P063",
+    "title": "Forecasting Demand with Intermittent Retail Observations",
+    "year": 2020,
+    "venue": "Journal of Data and Information Quality",
+    "abstract": "This paper presents an empirical investigation of sparse sales histories challenge conventional time-series assumptions. The proposed approach uses a hurdle-based forecasting approach separating occurrence and quantity, and is assessed with transaction records from products with irregular purchasing patterns. Across the reported experiments, the two-stage model improved aggregate planning accuracy for sparse items. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that promotional shocks remained difficult to anticipate. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "demand forecasting; intermittent series; retail analytics; time series"
+  },
+  {
+    "paper_id": "P064",
+    "title": "Detecting Data Quality Regressions in Production Pipelines",
+    "year": 2021,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "abstract": "Pipeline changes can introduce subtle errors that pass basic schema checks. This study investigates the issue through a monitoring framework using distribution, constraint, and relationship tests. The evaluation uses versioned production tables and injected data defects. Results indicate that relational checks detected errors missed by column-level summaries. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, threshold selection required knowledge of normal operating variation. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "data quality; pipeline monitoring; anomaly detection; production systems"
+  },
+  {
+    "paper_id": "P065",
+    "title": "Interpretable Clustering of Public Transport Journeys",
+    "year": 2022,
+    "venue": "Data Mining and Knowledge Discovery",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address mobility clusters are hard to use when their defining patterns are opaque by developing a constrained clustering workflow with route and time-based explanations. Experiments draw on anonymized journey records from a metropolitan transit system, with comparisons against established baselines and targeted stress tests. The results show that interpretable profiles helped distinguish commuting and event-related patterns. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, ticketing gaps limited inference about complete journeys. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "clustering; transport analytics; interpretability; mobility"
+  },
+  {
+    "paper_id": "P066",
+    "title": "Causal Evaluation of Digital Service Rollouts",
+    "year": 2023,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "abstract": "This paper presents an empirical investigation of before-and-after comparisons can confound service effects with broader trends. The proposed approach uses a matched difference-in-differences design with pre-trend diagnostics, and is assessed with staggered adoption records across local service offices. Across the reported experiments, adjusted estimates differed from simple aggregate comparisons. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that validity depended on measured confounders and parallel-trend assumptions. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "causal inference; program evaluation; digital services; econometrics"
+  },
+  {
+    "paper_id": "P067",
+    "title": "Graph Features for Detecting Coordinated Review Activity",
+    "year": 2024,
+    "venue": "Journal of Data and Information Quality",
+    "abstract": "Coordinated behavior may be distributed across accounts and products. This study investigates the issue through a temporal graph model combining reviewer, item, and timing relationships. The evaluation uses public product-review networks with independently sampled audits. Results indicate that network context improved ranking of suspicious activity clusters. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, suspicion scores required human investigation before action. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "graph analytics; fraud detection; review networks; temporal modeling"
+  },
+  {
+    "paper_id": "P068",
+    "title": "Efficient Query Planning for Large Geospatial Tables",
+    "year": 2025,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address spatial joins become expensive when data are unevenly distributed by developing an adaptive partitioning strategy using approximate density summaries. Experiments draw on synthetic and real geographic tables with varied spatial skew, with comparisons against established baselines and targeted stress tests. The results show that adaptive partitions reduced query time for several join workloads. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, summary construction added overhead for small tables. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "geospatial analytics; query optimization; spatial joins; partitioning"
+  },
+  {
+    "paper_id": "P069",
+    "title": "Uncertainty Communication in Interactive Dashboards",
+    "year": 2026,
+    "venue": "Data Mining and Knowledge Discovery",
+    "abstract": "This paper presents an empirical investigation of single-point estimates can imply more certainty than the underlying data supports. The proposed approach uses a dashboard design study comparing intervals, scenarios, and textual caveats, and is assessed with analyst tasks using operational and public indicator datasets. Across the reported experiments, interval displays improved recognition of fragile comparisons. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that effects varied with users' statistical familiarity. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "data visualization; uncertainty; dashboards; decision support"
+  },
+  {
+    "paper_id": "P070",
+    "title": "Benchmarking Tabular Models under Temporal Leakage",
+    "year": 2018,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "abstract": "Random splitting can overstate performance when records share future information. This study investigates the issue through a benchmark comparing random, grouped, and forward-chaining validation. The evaluation uses time-stamped tabular prediction tasks from several application areas. Results indicate that temporal validation produced more conservative and operationally relevant estimates. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, the benchmark did not cover every form of leakage. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "machine learning; tabular data; temporal validation; benchmarking"
+  },
+  {
+    "paper_id": "P071",
+    "title": "Congestion Control for Mixed Interactive and Bulk Traffic",
+    "year": 2021,
+    "venue": "ACM Internet Measurement Conference",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address shared links must balance responsiveness with efficient utilization by developing a delay-sensitive controller adapting its sending rate to queue dynamics. Experiments draw on emulated access networks carrying interactive and bulk flows, with comparisons against established baselines and targeted stress tests. The results show that the controller reduced latency spikes while maintaining throughput. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, performance depended on accurate delay measurements. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "congestion control; network latency; transport protocols; QoS"
+  },
+  {
+    "paper_id": "P072",
+    "title": "Resilient Routing in Intermittently Connected Sensor Networks",
+    "year": 2022,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "abstract": "This paper presents an empirical investigation of environmental sensors may lose links as nodes move or power down. The proposed approach uses a routing policy using link persistence and residual energy estimates, and is assessed with multi-hop testbeds and trace-driven network simulations. Across the reported experiments, persistence-aware routing improved delivery under intermittent connectivity. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that energy estimates became stale during rapid workload changes. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "wireless sensor networks; resilient routing; energy efficiency; IoT"
+  },
+  {
+    "paper_id": "P073",
+    "title": "Characterizing QUIC Performance on Variable Mobile Links",
+    "year": 2023,
+    "venue": "IEEE INFOCOM",
+    "abstract": "Transport behavior changes as mobile bandwidth and latency fluctuate. This study investigates the issue through a measurement study comparing connection setup and recovery behavior. The evaluation uses controlled cellular emulation and anonymized mobile traces. Results indicate that connection migration helped in some mobility patterns but not all. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, device and server implementations differed materially. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "QUIC; mobile networks; transport performance; measurement"
+  },
+  {
+    "paper_id": "P074",
+    "title": "Low-Overhead Telemetry for Programmable Data Planes",
+    "year": 2024,
+    "venue": "Computer Networks",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address fine-grained monitoring can consume resources needed for packet processing by developing a sampling strategy with adaptive counters and compact summaries. Experiments draw on programmable switch prototypes under varied traffic loads, with comparisons against established baselines and targeted stress tests. The results show that adaptive telemetry preserved useful trend information at lower overhead. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, short-lived bursts were sometimes underrepresented. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "programmable networks; telemetry; data planes; monitoring"
+  },
+  {
+    "paper_id": "P075",
+    "title": "Service Placement in Edge-Cloud Continuums",
+    "year": 2025,
+    "venue": "ACM Internet Measurement Conference",
+    "abstract": "This paper presents an empirical investigation of applications must trade response time against compute and backhaul costs. The proposed approach uses a placement optimizer incorporating workload forecasts and service dependencies, and is assessed with edge testbed measurements and geographically distributed simulations. Across the reported experiments, dependency-aware placement reduced selected end-to-end delays. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that forecast errors affected decisions during sudden demand changes. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "edge computing; service placement; optimization; latency"
+  },
+  {
+    "paper_id": "P076",
+    "title": "Detecting Routing Instability from Control-Plane Events",
+    "year": 2026,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "abstract": "Large event streams make early identification of unstable routes difficult. This study investigates the issue through a temporal detector over update frequency and path-change patterns. The evaluation uses public routing archives and controlled topology experiments. Results indicate that combined event features identified several instability patterns. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, benign maintenance events remained a source of alerts. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "BGP; routing stability; anomaly detection; control plane"
+  },
+  {
+    "paper_id": "P077",
+    "title": "Fair Bandwidth Allocation in Shared Campus Wi-Fi",
+    "year": 2018,
+    "venue": "IEEE INFOCOM",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address aggregate throughput can hide unequal service among device classes by developing a scheduler combining airtime accounting with application demand estimates. Experiments draw on campus access-point traces and repeatable laboratory workloads, with comparisons against established baselines and targeted stress tests. The results show that airtime-aware allocation improved fairness without large throughput loss. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, legacy devices constrained the achievable gains. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "Wi-Fi; bandwidth allocation; fairness; wireless LAN"
+  },
+  {
+    "paper_id": "P078",
+    "title": "Network Slicing for Bursty Industrial Applications",
+    "year": 2019,
+    "venue": "Computer Networks",
+    "abstract": "This paper presents an empirical investigation of industrial traffic mixes periodic control messages with unpredictable data bursts. The proposed approach uses a slice admission policy using delay budgets and burst estimates, and is assessed with private-network emulation with industrial traffic profiles. Across the reported experiments, admission control protected critical flows under tested load mixtures. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that the model assumed reasonably accurate traffic classes. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "network slicing; industrial IoT; admission control; 5G"
+  },
+  {
+    "paper_id": "P079",
+    "title": "Measuring DNS Privacy and Resolver Reliability",
+    "year": 2020,
+    "venue": "ACM Internet Measurement Conference",
+    "abstract": "Encrypted name resolution introduces new operational and privacy trade-offs. This study investigates the issue through a longitudinal measurement of resolver availability, latency, and policy behavior. The evaluation uses distributed probes querying public and managed resolvers. Results indicate that reliability varied by access network and resolver configuration. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, measurements could not reveal all provider-side processing. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "DNS; privacy; encrypted resolution; network measurement"
+  },
+  {
+    "paper_id": "P080",
+    "title": "Predicting Optical Link Degradation from Operational Telemetry",
+    "year": 2021,
+    "venue": "IEEE/ACM Transactions on Networking",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address subtle changes in optical components can precede service-affecting faults by developing a time-series model using power, temperature, and error counters. Experiments draw on anonymized optical transport telemetry and maintenance records, with comparisons against established baselines and targeted stress tests. The results show that multi-signal features improved warning consistency over isolated thresholds. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, fault labels were sparse and maintenance practices varied. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "optical networks; fault prediction; telemetry; reliability"
+  },
+  {
+    "paper_id": "P081",
+    "title": "Short-Term Solar Generation Forecasting under Cloud Transitions",
+    "year": 2024,
+    "venue": "Applied Energy",
+    "abstract": "This paper presents an empirical investigation of rapid cloud movement creates local generation ramps that challenge day-ahead estimates. The proposed approach uses a sky-image and irradiance fusion model with uncertainty intervals, and is assessed with rooftop photovoltaic sites and synchronized sky-camera observations. Across the reported experiments, image context improved ramp forecasts during selected cloudy periods. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that camera obstruction and changing fields of view affected reliability. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "solar forecasting; photovoltaic systems; cloud dynamics; uncertainty"
+  },
+  {
+    "paper_id": "P082",
+    "title": "Battery Dispatch for Community Microgrids",
+    "year": 2025,
+    "venue": "Renewable Energy",
+    "abstract": "Local storage must balance household demand, renewable supply, and battery wear. This study investigates the issue through a degradation-aware controller using rolling demand forecasts. The evaluation uses simulated community microgrids calibrated with measured load profiles. Results indicate that the controller reduced peak imports while moderating cycling intensity. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, benefits depended on tariff design and forecast quality. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "microgrids; battery storage; energy management; dispatch"
+  },
+  {
+    "paper_id": "P083",
+    "title": "Wind Turbine Condition Monitoring with Sparse Labels",
+    "year": 2026,
+    "venue": "IEEE Transactions on Sustainable Energy",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address maintenance datasets contain many normal periods but few confirmed faults by developing a semi-supervised detector combining vibration and operating context. Experiments draw on turbine supervisory records and selected maintenance inspections, with comparisons against established baselines and targeted stress tests. The results show that contextual normalization reduced false alarms across operating regimes. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, fault categories remained imbalanced. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "wind energy; condition monitoring; semi-supervised learning; vibration"
+  },
+  {
+    "paper_id": "P084",
+    "title": "Recycling Pathways for End-of-Life Photovoltaic Modules",
+    "year": 2018,
+    "venue": "Energy Conversion and Management",
+    "abstract": "This paper presents an empirical investigation of growing module waste creates uncertainty about material recovery and logistics. The proposed approach uses a life-cycle comparison of collection and separation scenarios, and is assessed with published process inventories and regional transport assumptions. Across the reported experiments, recovery yields and transport distance strongly influenced scenario outcomes. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that results varied with local energy mix and facility scale. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "photovoltaic recycling; life-cycle assessment; circular economy; materials"
+  },
+  {
+    "paper_id": "P085",
+    "title": "Forecast-Guided Charging for Electric Vehicle Fleets",
+    "year": 2019,
+    "venue": "Applied Energy",
+    "abstract": "Fleet charging can coincide with local peaks and variable renewable output. This study investigates the issue through a scheduling model coordinating departure needs and grid conditions. The evaluation uses fleet usage traces and simulated distribution-network constraints. Results indicate that forecast-guided charging shifted flexible demand toward lower-stress periods. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, unexpected trips reduced available flexibility. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "electric vehicles; smart charging; demand response; scheduling"
+  },
+  {
+    "paper_id": "P086",
+    "title": "Assessing Small Hydropower under Changing Flow Regimes",
+    "year": 2020,
+    "venue": "Renewable Energy",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address historical averages may misrepresent future seasonal water availability by developing a scenario analysis combining flow projections and ecological constraints. Experiments draw on river gauge records, climate scenarios, and plant characteristics, with comparisons against established baselines and targeted stress tests. The results show that seasonal operating windows changed more than annual energy totals. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, projection uncertainty was substantial in ungauged catchments. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "small hydropower; streamflow; climate scenarios; energy planning"
+  },
+  {
+    "paper_id": "P087",
+    "title": "Thermal Management in High-Density Battery Packs",
+    "year": 2021,
+    "venue": "IEEE Transactions on Sustainable Energy",
+    "abstract": "This paper presents an empirical investigation of temperature gradients can reduce performance and accelerate uneven aging. The proposed approach uses a coupled thermal model comparing passive and liquid cooling layouts, and is assessed with instrumented module experiments and validated numerical simulations. Across the reported experiments, flow distribution mattered as much as nominal coolant capacity. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that the study focused on a limited range of cell formats. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "battery thermal management; cooling; energy storage; modeling"
+  },
+  {
+    "paper_id": "P088",
+    "title": "Community Acceptance of Floating Offshore Wind",
+    "year": 2022,
+    "venue": "Energy Conversion and Management",
+    "abstract": "Technical feasibility does not guarantee support from coastal communities. This study investigates the issue through a mixed-method assessment of perceived benefits, concerns, and trust. The evaluation uses coastal interviews and structured survey responses. Results indicate that early engagement and transparent impact information were associated with higher acceptance. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, findings reflected the selected coastal regions. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "offshore wind; social acceptance; coastal communities; energy transition"
+  },
+  {
+    "paper_id": "P089",
+    "title": "Power Quality in Inverter-Dominated Distribution Feeders",
+    "year": 2023,
+    "venue": "Applied Energy",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address distributed generation changes voltage behavior and protection coordination by developing a simulation and field-measurement study of inverter control settings. Experiments draw on distribution feeder models and monitored photovoltaic installations, with comparisons against established baselines and targeted stress tests. The results show that coordinated settings reduced selected voltage excursions. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, results depended on feeder impedance and inverter capability. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "distributed generation; power quality; inverters; distribution grids"
+  },
+  {
+    "paper_id": "P090",
+    "title": "Second-Life Batteries for Stationary Storage Applications",
+    "year": 2024,
+    "venue": "Renewable Energy",
+    "abstract": "This paper presents an empirical investigation of retired vehicle batteries have variable remaining capacity and uncertain histories. The proposed approach uses a screening and dispatch framework using health estimates and pack heterogeneity, and is assessed with laboratory measurements of repurposed modules and duty-cycle simulations. Across the reported experiments, careful grouping improved usable capacity estimates for stationary operation. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that long-term degradation remained uncertain. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "second-life batteries; stationary storage; battery health; reuse"
+  },
+  {
+    "paper_id": "P091",
+    "title": "Cross-Lingual Retrieval for Low-Resource Public Documents",
+    "year": 2018,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "abstract": "Users need to find relevant material when queries and documents use different languages. This study investigates the issue through a multilingual dense retriever with terminology-aware contrastive training. The evaluation uses parallel and weakly aligned public-service documents. Results indicate that retrieval improved for several low-resource language pairs. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, performance remained uneven for dialectal text. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "cross-lingual retrieval; multilingual NLP; low-resource languages; search"
+  },
+  {
+    "paper_id": "P092",
+    "title": "Detecting Unsupported Claims in Long-Form Summaries",
+    "year": 2019,
+    "venue": "EMNLP",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address summary systems can combine supported facts with plausible but unverified statements by developing a claim decomposition model linked to sentence-level evidence retrieval. Experiments draw on news and scientific documents with human-annotated support relations, with comparisons against established baselines and targeted stress tests. The results show that claim-level scoring exposed errors hidden by document-level similarity. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, annotation disagreements were common for implied claims. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "factuality; summarization; evidence verification; language models"
+  },
+  {
+    "paper_id": "P093",
+    "title": "Domain Adaptation for Legal Named Entity Recognition",
+    "year": 2020,
+    "venue": "NAACL",
+    "abstract": "This paper presents an empirical investigation of legal entities differ from the categories and wording found in general corpora. The proposed approach uses a domain-adaptive encoder with boundary-aware training, and is assessed with court decisions and public legal notices from multiple jurisdictions. Across the reported experiments, adaptation improved entity boundary consistency in held-out documents. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that jurisdiction-specific terminology still required review. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "legal NLP; named entity recognition; domain adaptation; information extraction"
+  },
+  {
+    "paper_id": "P094",
+    "title": "Conversational Search with Clarification Questions",
+    "year": 2021,
+    "venue": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+    "abstract": "Ambiguous queries often lead retrieval systems toward irrelevant results. This study investigates the issue through a dialogue policy that asks targeted questions before ranking documents. The evaluation uses simulated information-seeking sessions and annotated search tasks. Results indicate that clarification improved relevance when the missing constraint changed the answer. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, extra turns were less useful for simple factual queries. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "conversational search; query clarification; information retrieval; dialogue"
+  },
+  {
+    "paper_id": "P095",
+    "title": "Robust Sentiment Analysis under Code-Switching",
+    "year": 2022,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address mixed-language posts challenge tokenization and sentiment cues by developing a subword model augmented with language-switch and context features. Experiments draw on social posts containing several language combinations, with comparisons against established baselines and targeted stress tests. The results show that contextual features improved performance over monolingual baselines. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, informal spelling and sarcasm remained difficult. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "sentiment analysis; code-switching; multilingual text; social media"
+  },
+  {
+    "paper_id": "P096",
+    "title": "Summarizing Scientific Evidence with Contradiction Awareness",
+    "year": 2023,
+    "venue": "EMNLP",
+    "abstract": "This paper presents an empirical investigation of literature reviews must represent disagreement rather than flattening findings. The proposed approach uses a retrieval-and-generation pipeline tracking study design and result polarity, and is assessed with research abstracts and full-text sections from selected disciplines. Across the reported experiments, contradiction-aware prompts improved representation of conflicting outcomes. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that automated extraction sometimes confused subgroup and overall results. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "scientific summarization; evidence synthesis; contradiction; research literature"
+  },
+  {
+    "paper_id": "P097",
+    "title": "Speech Transcription for Noisy Classroom Recordings",
+    "year": 2024,
+    "venue": "NAACL",
+    "abstract": "Classroom audio includes overlapping speech, reverberation, and subject-specific vocabulary. This study investigates the issue through a domain-adapted recognizer with speaker-aware segmentation. The evaluation uses consented lecture recordings across different room conditions. Results indicate that vocabulary adaptation improved recognition of technical terms. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, overlapping discussion remained a major source of errors. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "automatic speech recognition; education; noisy speech; speaker diarization"
+  },
+  {
+    "paper_id": "P098",
+    "title": "Detecting Toxicity without Penalizing Dialectal Language",
+    "year": 2025,
+    "venue": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+    "abstract": "Reliable progress in this area requires methods that remain useful when data and operating conditions are imperfect. We address moderation systems may mistake dialect features for hostile intent by developing a counterfactual evaluation and dialect-balanced training procedure. Experiments draw on annotated comments spanning multiple varieties of English, with comparisons against established baselines and targeted stress tests. The results show that the revised model reduced several dialect-linked false positives. We also examine error patterns and the extent to which improvements persist across subsets, since aggregate performance can conceal important weaknesses. The analysis indicates that the method is most useful when its outputs are reviewed alongside relevant contextual information. However, toxicity judgments remained context-dependent. These observations motivate follow-up evaluation with independently collected data and clearly specified operational criteria. Overall, the work contributes an empirically tested approach and a set of evaluation considerations for subsequent studies.",
+    "keywords": "content moderation; dialect fairness; toxicity detection; NLP"
+  },
+  {
+    "paper_id": "P099",
+    "title": "Temporal Event Extraction from Financial Narratives",
+    "year": 2026,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "abstract": "This paper presents an empirical investigation of event timelines are difficult to reconstruct from reports with implicit dates. The proposed approach uses a joint model for event triggers, participants, and temporal relations, and is assessed with financial disclosures and archived business news. Across the reported experiments, joint extraction improved ordering of related events. Beyond headline performance, the study considers robustness, error distribution, and the practical cost of adopting the method in an existing workflow. The results provide evidence that the selected signals and design choices can improve analysis under the evaluated conditions, while also showing why context-specific validation remains important. A key limitation is that implicit references required broader document context. Accordingly, the conclusions are bounded by the available observations and should not be read as a universal performance guarantee. The paper outlines reproducible evaluation steps and identifies data collection priorities that could support broader validation in future work.",
+    "keywords": "event extraction; temporal relations; financial text; information extraction"
+  },
+  {
+    "paper_id": "P100",
+    "title": "Measuring Prompt Sensitivity in Text Classification",
+    "year": 2018,
+    "venue": "EMNLP",
+    "abstract": "Small instruction changes can cause unstable predictions from prompted models. This study investigates the issue through a controlled evaluation varying wording, examples, and label descriptions. The evaluation uses balanced text classification tasks across several domains. Results indicate that some prompt templates produced substantial prediction variation. Additional analysis examines sensitivity to dataset composition, operating conditions, and measurement choices, rather than relying only on a single aggregate score. The findings suggest practical value for researchers and practitioners designing systems that must operate beyond carefully controlled benchmarks. At the same time, results depended on model version and inference settings. Future work should test the approach across broader populations, settings, and longer observation periods, while documenting assumptions that influence reproducibility. The study therefore treats the reported gains as evidence for a promising method, not as proof that one configuration will be optimal in every deployment.",
+    "keywords": "prompt sensitivity; text classification; large language models; robustness"
+  }
+]
